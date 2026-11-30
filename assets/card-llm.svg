@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" role="img" aria-label="Trustworthy generative AI labs">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#12304a"/></linearGradient>
+<linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="av" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.p{animation:p 3s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:.25}50%{opacity:1}}
+.d{stroke:url(#ac);stroke-width:2;stroke-dasharray:5 9;fill:none;animation:d 3s linear infinite}
+@keyframes d{to{stroke-dashoffset:-140}}
+.r{fill:none;stroke:#38bdf8;stroke-width:1.5;animation:r 3s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes r{0%{opacity:.8;transform:scale(.4)}100%{opacity:0;transform:scale(1.5)}}
+</style>
+</defs>
+<rect width="1200" height="140" rx="14" fill="url(#bg)"/>
+<rect x="26" y="36" width="5" height="68" rx="2.5" fill="url(#av)"/>
+<text x="46" y="60" font-size="13" font-weight="600" letter-spacing="2" fill="#7dd3fc">LLM EVALUATION · PUBLIC REPOSITORY</text>
+<text x="46" y="96" font-size="24" font-weight="700" fill="#ffffff">Trustworthy generative AI labs</text>
+<g transform="translate(1035,20)"><rect class="p" style="animation-delay:0.0s" x="0" y="4" width="140" height="11" rx="5.5" fill="url(#ac)"/><rect class="p" style="animation-delay:0.4s" x="0" y="23" width="112" height="11" rx="5.5" fill="url(#ac)"/><rect class="p" style="animation-delay:0.8s" x="0" y="42" width="128" height="11" rx="5.5" fill="url(#ac)"/><rect class="p" style="animation-delay:1.2s" x="0" y="61" width="84" height="11" rx="5.5" fill="url(#ac)"/><rect class="p" style="animation-delay:1.6s" x="0" y="80" width="104" height="11" rx="5.5" fill="url(#ac)"/></g>
+</svg>
