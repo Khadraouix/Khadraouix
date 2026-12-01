@@ -141,6 +141,11 @@ A **4 to 5 month technical internship starting April 2027**, in a team where I c
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Khadraouix/Khadraouix/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Khadraouix/Khadraouix/output/github-snake.svg" width="100%" alt="My contribution graph, animated as a snake eating the contribution squares" />
+</picture>
+
 <img src="https://streak-stats.demolab.com?user=Khadraouix&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
 </div>
