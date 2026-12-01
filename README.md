@@ -25,22 +25,26 @@
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/card-generative.svg" width="100%" alt="Generative AI project: Generative data reconstruction" />
+<a href="https://github.com/richardghostr/Projet-Fundamentals-of-Generative-AI-"><img src="assets/card-generative.svg" width="100%" alt="Generative AI project: Generative data reconstruction" /></a>
 
 Rebuilding corrupted cosmology spectra and blood-cell images with a **VAE, a GAN and a diffusion model**, then measuring how much downstream performance is recovered.
 
 **My part:** the conditional diffusion model and the shared training infrastructure.
+
+🔒 [Repository](https://github.com/richardghostr/Projet-Fundamentals-of-Generative-AI-) · private team repo, access on request
 
 `PyTorch` `Diffusion` `VAE` `GAN` `U-Net`
 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/card-credit.svg" width="100%" alt="Machine learning project: Credit-risk scoring" />
+<a href="https://github.com/aydi26/projet-ML-"><img src="assets/card-credit.svg" width="100%" alt="Machine learning project: Credit-risk scoring" /></a>
 
 Predicting default at origination on about **589,000 Lending Club loans**, under a strict anti-leakage and reproducibility protocol.
 
 **My part:** data engineering and data quality (variable audit, cleaning, preprocessing).
+
+🔒 [Repository](https://github.com/aydi26/projet-ML-) · private team repo, access on request
 
 `Python` `scikit-learn` `AutoML` `pytest`
 
@@ -49,22 +53,26 @@ Predicting default at origination on about **589,000 Lending Club loans**, under
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/card-accidents.svg" width="100%" alt="Data science project: Road accidents in France" />
+<a href="https://github.com/aydi26/Projet-Programming-in-Data-Science"><img src="assets/card-accidents.svg" width="100%" alt="Data science project: Road accidents in France" /></a>
 
 KDD study of about **382,000 injury accidents (2019-2025)**: aggregation, frequent patterns, SARIMA forecasting and spatial clustering, served in a dashboard.
 
 **My part:** exploratory analysis, the aggregation query enriched with INSEE population data, and the dashboard base.
+
+🔒 [Repository](https://github.com/aydi26/Projet-Programming-in-Data-Science) · private team repo, access on request
 
 `Pandas` `Dash` `HDBSCAN` `SARIMA`
 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/card-funding.svg" width="100%" alt="Industry project with Air France: FundingFinder" />
+<a href="https://github.com/khemhokmeng-spec/Air-France-Project"><img src="assets/card-funding.svg" width="100%" alt="Industry project with Air France: FundingFinder" /></a>
 
 A tool that gathers public funding opportunities in one place and matches them to company projects, built with **Air France** as the industry partner.
 
 **My part:** the backend, with the API and the collection scrapers.
+
+🔒 [Repository](https://github.com/khemhokmeng-spec/Air-France-Project) · private team repo, access on request
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `Streamlit`
 
@@ -73,7 +81,7 @@ A tool that gathers public funding opportunities in one place and matches them t
 <tr>
 <td colspan="2" valign="top">
 
-<img src="assets/card-llm.svg" width="100%" alt="LLM evaluation, public repository: Trustworthy generative AI labs" />
+<a href="https://github.com/fznorat/nextgenAI_tds"><img src="assets/card-llm.svg" width="100%" alt="LLM evaluation, public repository: Trustworthy generative AI labs" /></a>
 
 Benchmark of **five LLMs on text-to-SQL**, measured against our own reference, followed by quorum voting and a routing rule.
 
@@ -85,7 +93,7 @@ Benchmark of **five LLMs on text-to-SQL**, measured against our own reference, f
 </tr>
 </table>
 
-> Four of these are private team repositories. I am happy to walk through the code on request.
+> The four repositories marked 🔒 are private team repositories, so their links only open for people with access. I am happy to walk through the code on request.
 
 ## 🛠️ Tech stack
 
