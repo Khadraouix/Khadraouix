@@ -31,7 +31,7 @@ Rebuilding corrupted cosmology spectra and blood-cell images with a **VAE, a GAN
 
 **My part:** the conditional diffusion model and the shared training infrastructure.
 
-🔒 [Repository](https://github.com/richardghostr/Projet-Fundamentals-of-Generative-AI-) · private team repo, access on request
+**[View the repository](https://github.com/richardghostr/Projet-Fundamentals-of-Generative-AI-)** · team project
 
 `PyTorch` `Diffusion` `VAE` `GAN` `U-Net`
 
@@ -44,7 +44,7 @@ Predicting default at origination on about **589,000 Lending Club loans**, under
 
 **My part:** data engineering and data quality (variable audit, cleaning, preprocessing).
 
-🔒 [Repository](https://github.com/aydi26/projet-ML-) · private team repo, access on request
+**[View the repository](https://github.com/aydi26/projet-ML-)** · team project
 
 `Python` `scikit-learn` `AutoML` `pytest`
 
@@ -59,7 +59,7 @@ KDD study of about **382,000 injury accidents (2019-2025)**: aggregation, freque
 
 **My part:** exploratory analysis, the aggregation query enriched with INSEE population data, and the dashboard base.
 
-🔒 [Repository](https://github.com/aydi26/Projet-Programming-in-Data-Science) · private team repo, access on request
+**[View the repository](https://github.com/aydi26/Projet-Programming-in-Data-Science)** · team project
 
 `Pandas` `Dash` `HDBSCAN` `SARIMA`
 
@@ -93,7 +93,7 @@ Benchmark of **five LLMs on text-to-SQL**, measured against our own reference, f
 </tr>
 </table>
 
-> The four repositories marked 🔒 are private team repositories, so their links only open for people with access. I am happy to walk through the code on request.
+> FundingFinder is a private repository because it is an industry project. I am happy to walk through the code on request.
 
 ## 🛠️ Tech stack
 
