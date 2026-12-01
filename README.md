@@ -116,6 +116,33 @@ Benchmark of **five LLMs on text-to-SQL**, measured against our own reference, f
 | 🙂 **Sofrecom Mood** - daily mood and weather tracking app for employees | Flutter, Spring Boot | [App](https://github.com/Khadraouix/Sofrecom-mood) · [Backend](https://github.com/Khadraouix/Sofrecom-mood-Backend) |
 | 📚 **E-Kids** - e-learning platform for children | Angular, PHP | [Frontend](https://github.com/Khadraouix/E-Kids) · [Backend](https://github.com/Khadraouix/E-Kids-Backend) |
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Khadraouix/bus-tracking-Mobile-App"><img src="https://raw.githubusercontent.com/Khadraouix/bus-tracking-Mobile-App/main/docs/bus-showcase.png" width="100%" alt="Bus Tracking mobile app screens" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Khadraouix/bus-tracking-Web-App"><img src="https://raw.githubusercontent.com/Khadraouix/bus-tracking-Web-App/main/docs/web-showcase.png" width="100%" alt="Bus Tracking web app screens" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Khadraouix/Sofrecom-mood"><img src="https://raw.githubusercontent.com/Khadraouix/Sofrecom-mood/main/docs/mood-showcase.png" width="100%" alt="Sofrecom Mood app screens" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Khadraouix/E-Kids"><img src="https://raw.githubusercontent.com/Khadraouix/E-Kids/main/docs/kids-showcase.png" width="100%" alt="E-Kids platform screens" /></a>
+
+</td>
+</tr>
+</table>
+
 ## 💼 Experience
 
 | Period | Role |
