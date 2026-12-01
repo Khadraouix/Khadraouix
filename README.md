@@ -72,7 +72,7 @@ A tool that gathers public funding opportunities in one place and matches them t
 
 **My part:** the backend, with the API and the collection scrapers.
 
-🔒 [Repository](https://github.com/khemhokmeng-spec/Air-France-Project) · private team repo, access on request
+**[View the repository](https://github.com/khemhokmeng-spec/Air-France-Project)** · team project
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `Streamlit`
 
@@ -92,8 +92,6 @@ Benchmark of **five LLMs on text-to-SQL**, measured against our own reference, f
 </td>
 </tr>
 </table>
-
-> FundingFinder is a private repository because it is an industry project. I am happy to walk through the code on request.
 
 ## 🛠️ Tech stack
 
